@@ -1,0 +1,28 @@
+{
+  "name": "akilvoltasi-match-insights",
+  "version": "1.0.0",
+  "description": "Summarize quiz match history, answer accuracy, and strongest categories in JavaScript or TypeScript.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bilalyksl/akilvoltasi-match-insights.git"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.tr.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/summary.mjs"
+  }
+}
