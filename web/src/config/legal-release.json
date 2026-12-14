@@ -1,0 +1,85 @@
+{
+  "version": "demo-v1",
+  "published_date": "2026-12-13",
+  "membership_statement": "Üyelik sözleşmesini ve kullanım koşullarını kabul ediyorum.",
+  "notice_statement": "Örnek aydınlatma metnini okudum.",
+  "documents": {
+    "kullanim-kosullari": {
+      "title": "Örnek · Üyelik ve kullanım koşulları",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Bu sayfa, kayıt ekranının nasıl çalıştığını göstermek içindir. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "kvkk": {
+      "title": "Örnek · Kişisel veriler hakkında bilgilendirme",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Deneme için yalnızca kurgusal oyuncu bilgileri kullanın. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "gizlilik": {
+      "title": "Örnek · Gizlilik",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Gerçek hesap, kimlik veya ödeme bilgisi girmeyin. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "cerezler": {
+      "title": "Örnek · Çerezler ve yerel depolama",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Dil tercihi bu tarayıcıda kaydedilebilir. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "mesafeli-satis": {
+      "title": "Örnek · Mesafeli satış",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Mağaza örneğini incelemek için satın alma yapmayın. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "on-bilgilendirme": {
+      "title": "Örnek · Ön bilgilendirme",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Deneme paketleri yalnızca kullanıcı arayüzünü örnekler. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "iptal-iade": {
+      "title": "Örnek · İptal ve iade",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "Deneme ekranından gerçek sipariş veya iade talebi oluşturmayın. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    },
+    "iletisim": {
+      "title": "Örnek · İletişim",
+      "sections": [
+        {
+          "title": "Yalnızca yerel deneme için",
+          "text": "demo@example.invalid örnek bir e-posta adresidir. Bu örnek metin sözleşme niteliği taşımaz."
+        }
+      ]
+    }
+  },
+  "purchase_statements": [
+    "Örnek paketi inceledim.",
+    "Deneme koşullarını okudum.",
+    "Bu ekranın yerel deneme için olduğunu anladım."
+  ]
+}

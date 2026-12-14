@@ -1,10 +1,10 @@
 # AkılVoltası Match Insights
 
-[Türkçe](README.tr.md) · [Example](examples/summary.mjs) · [TypeScript](examples/typed.mts)
+[Play AkılVoltası](https://akilvoltasi.vercel.app/) · [Web client and playable demo](web/) · [Türkçe](README.tr.md) · [Example](examples/summary.mjs) · [TypeScript](examples/typed.mts)
 
 Calculate a player's quiz accuracy, win count, total XP and strongest category from completed matches. The module runs locally in a browser or Node.js and has no runtime dependencies.
 
-This is a standalone extraction of the match-history calculation from AkılVoltası, a Turkish multiplayer quiz game. It includes synthetic examples and tests. The game, player data and backend are private.
+This is a standalone extraction of the match-history calculation from AkılVoltası, a Turkish multiplayer quiz game. It includes synthetic examples and tests. The [web folder](web/) contains a standalone playable demo and client source. Player data and production services remain private.
 
 ## Run locally
 

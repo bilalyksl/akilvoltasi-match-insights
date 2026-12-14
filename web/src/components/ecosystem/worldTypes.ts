@@ -1,0 +1,5 @@
+export interface WorldContent {id:string;kind:string;title:string;description:string;topic:string;difficulty:number;minutes:number;week:number;body:string[];badge?:string;prerequisite?:string;question_count:number;unlocked:boolean;completed:boolean;attempts:number;best_correct:number;resume_run_id:string|null}
+export interface WorldCatalog {items:WorldContent[];weeks:{week:number;title:string}[];content:WorldContent|null}
+import { t } from '../../lib/i18n';
+export const worldKinds:Record<string,string>={get pack(){return t('Tematik paket','Themed package')},get story(){return t('Hikâyeli keşif','Story discovery')},get mastery(){return t('Ustalık yolu','Mastery path')},get media(){return t('Görsel ve ses','Images and audio')},get article(){return t('Dergi','Magazine')}};
+export const worldTopics:Record<string,string>={get bilim(){return t('Bilim','Science')},get cografya(){return t('Coğrafya','Geography')},get tarih(){return t('Tarih','History')},get sanat(){return t('Sanat','Art')},get populer(){return t('Popüler kültür','Popular culture')},get genel(){return t('Mantık ve genel kültür','Logic and general knowledge')}};

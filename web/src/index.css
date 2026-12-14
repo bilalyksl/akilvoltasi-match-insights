@@ -1,0 +1,221 @@
+@import 'tailwindcss';
+@config '../tailwind.config.js';
+/* Frame styles stored in the database must be explicit Tailwind build inputs. */
+@source inline("ring-4 ring-orange-700/80 ring-slate-300 ring-yellow-400 ring-cyan-400 ring-pink-500 shadow-[0_0_10px_rgba(194,65,12,0.6)] shadow-[0_0_15px_rgba(203,213,225,0.8)] shadow-[0_0_20px_rgba(250,204,21,0.9)] shadow-[0_0_25px_rgba(34,211,238,1)] shadow-[0_0_30px_rgba(236,72,153,1)]");
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --color-surface: #0f1419;
+  --color-surface-elevated: #1a2332;
+  --color-surface-muted: #243044;
+  --color-accent: #6366f1;
+  --color-accent-hover: #818cf8;
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-bgPop: #1e1b4b;
+  --color-cardPop: #2e1065;
+  --color-neonGreen: #ccff00;
+  --color-neonPink: #ff007f;
+  --color-neonCyan: #00f0ff;
+  --color-neonYellow: #ffcc00;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ─── Warp Background: gökkuşağı tünel ─── */
+
+@keyframes warp-rainbow-beam {
+  0% {
+    transform: translate(-50%, 110%);
+    opacity: 0;
+  }
+  6% {
+    opacity: 1;
+  }
+  94% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -115%);
+    opacity: 0;
+  }
+}
+
+@keyframes warp-rainbow-grid-flow {
+  0% {
+    background-position:
+      0 0,
+      0 0;
+    filter: hue-rotate(0deg) brightness(1);
+  }
+  50% {
+    filter: hue-rotate(180deg) brightness(1.15);
+  }
+  100% {
+    background-position:
+      0 5%,
+      5% 0;
+    filter: hue-rotate(360deg) brightness(1);
+  }
+}
+
+@keyframes warp-rainbow-beam-hue {
+  0% {
+    filter: hue-rotate(0deg) saturate(1.1);
+  }
+  100% {
+    filter: hue-rotate(360deg) saturate(1.25);
+  }
+}
+
+@keyframes warp-center-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.05);
+  }
+}
+
+.warp-scene {
+  clip-path: inset(0);
+}
+
+.warp-tunnel-face {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+.warp-rainbow-grid {
+  animation: warp-rainbow-grid-flow 8s linear infinite;
+}
+
+.warp-rainbow-beam {
+  animation-name: warp-rainbow-beam;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+.warp-rainbow-beam::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  animation: warp-rainbow-beam-hue 4s linear infinite;
+  mix-blend-mode: screen;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.warp-center-glow {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(236, 72, 153, 0.12) 0%,
+    rgba(251, 146, 60, 0.08) 18%,
+    rgba(34, 197, 94, 0.06) 36%,
+    rgba(56, 189, 248, 0.08) 54%,
+    rgba(167, 139, 250, 0.1) 72%,
+    transparent 85%
+  );
+  animation: warp-center-pulse 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .warp-rainbow-grid,
+  .warp-rainbow-beam,
+  .warp-rainbow-beam::after,
+  .warp-center-glow {
+    animation: none;
+  }
+}
+
+/* ─── EFSANEVİ ÇERÇEVELER İÇİN ÖZEL ANİMASYONLAR ─── */
+
+/* Neon Siberpunk Çerçeve (Neon Cyberpunk Frame) */
+@keyframes neon-pulse {
+  0% {
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0aa;
+    border-color: #0ff;
+  }
+  100% {
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 40px #0ff, 0 0 80px #0aa;
+    border-color: #fff;
+  }
+}
+
+.frame-neon {
+  border: 4px solid #0ff;
+  animation: neon-pulse 1s infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frame-neon {
+    animation: none;
+  }
+}
+
+/* ─── SPRITE ÇERÇEVELER (Tek resimden 4 çerçeve) ─── */
+.frame-sprite {
+  background-image: none; /* Legacy sprites are mapped to available frame assets in UserAvatar. */
+  background-size: 400% 100%; /* 4 çerçeve yatayda */
+  background-repeat: no-repeat;
+  width: 135%;
+  height: 135%;
+  position: absolute;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.frame-sprite-1 {
+  background-position: 0% 0%;
+}
+
+.frame-sprite-2 {
+  background-position: 33.33% 0%;
+}
+
+.frame-sprite-3 {
+  background-position: 66.66% 0%;
+}
+
+.frame-sprite-4 {
+  background-position: 100% 0%;
+}
+
+/* ─── NEON MENU GÖLGELERİ ─── */
+.glow-pink {
+  box-shadow: 0 0 20px rgba(255, 0, 127, 0.4);
+}
+
+.glow-green {
+  box-shadow: 0 0 20px rgba(204, 255, 0, 0.4);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+}
+
+.border-pop {
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Server-authorized, time-limited sabotage effects. */
+.sabotage-ink { filter: blur(3px); }
+.sabotage-blur .sabotage-question { filter: blur(6px); }
+
+.player-room-link{border-radius:6px}.player-room-link:focus-visible{outline:2px solid #9dd6f5;outline-offset:4px}.player-room-link:hover{text-decoration:underline;text-underline-offset:3px}

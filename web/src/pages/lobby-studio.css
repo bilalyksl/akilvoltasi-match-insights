@@ -1,0 +1,53 @@
+.lobby-studio {
+  min-height: 100vh;
+  color: #f3f0e7;
+  background: radial-gradient(ellipse at 50% 0, #30234c55, transparent 60%), #0b101d;
+  font-family: var(--font-sans);
+}
+.lobby-studio__shell { max-width: 960px; }
+.lobby-studio__masthead { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid #ffffff12; }
+.lobby-studio__masthead > span:first-child { font-size: 20px; font-weight: 900; letter-spacing: -.6px; }
+.lobby-studio__masthead > span:first-child span { color: #d9ef7a; }
+.lobby-studio__masthead > span:last-child { color: #9297ad; font-size: 10px; letter-spacing: .2em; }
+.lobby-studio__header { text-align: center; padding: 40px 0 30px; }
+.lobby-studio__eyebrow { color: #d9ef7a; font-size: 10px; letter-spacing: .24em; font-weight: 800; }
+.lobby-studio__header h1 { font-size: clamp(30px, 5vw, 50px); letter-spacing: -.04em; line-height: 1.15; font-weight: 850; margin: 10px 0; }
+.lobby-studio__intro { color: #a9adbc; font-size: 14px; }
+.lobby-studio__code { margin-top: 26px; }
+.lobby-studio__code > p { color: #f3f0e7; font-size: 28px; letter-spacing: .16em; filter: none; }
+.lobby-studio__code > button { color: #d9ef7a; border-color: #d9ef7a40; }
+.lobby-studio__invite { max-width: 620px; margin: 22px auto 0; }
+.lobby-studio__invite > div { border: 1px solid #ffffff12; border-radius: 14px; background: #111828; padding: 14px 16px; text-align: left; }
+.lobby-studio__invite button { background: #d9ef7a; color: #101713; border-radius: 8px; box-shadow: none; }
+.lobby-studio__invite input { background: #0b101d; border: 1px solid #ffffff0c; color: #b6bac8; border-radius: 7px; }
+.lobby-studio__invite p { color: #bcc3d5; font-size: 10px; letter-spacing: .04em; }
+.lobby-studio__roster-heading { display:flex; justify-content:space-between; align-items:center; margin:10px 0 18px; gap:12px; }
+.lobby-studio__roster-heading h2 { font-size: 15px; font-weight: 700; }
+.lobby-studio__roster-heading > span { color: #a4abc0; font-size: 12px; }
+.lobby-studio__seats { position:relative; isolation:isolate; gap:0; overflow:hidden; border-block:1px solid #ffffff13; background:linear-gradient(150deg,#ffffff03,transparent); }
+.lobby-studio__seats::before { content:''; position:absolute; z-index:-1; width:76%; aspect-ratio:1; border:1px solid #d9ef7a0c; border-radius:50%; left:12%; top:-55%; box-shadow:0 0 0 36px #d9ef7a02,0 0 0 72px #d9ef7a02; pointer-events:none; }
+.lobby-studio__seats > [data-seat] { min-width:0; padding:24px 12px; border:0; border-radius:0; background:transparent; box-shadow:none; backdrop-filter:none; }
+.lobby-studio__seats > [data-me=true] { background:linear-gradient(180deg,#d9ef7a0e,transparent); }
+.lobby-studio__seats > [data-me=true]::after { content:''; position:absolute; bottom:0; width:36px; height:2px; background:#d9ef7a; }
+.lobby-studio__seats > [data-occupied=false] { opacity:.68; }
+.lobby-studio__actions { border-top:1px solid #ffffff12; padding-top:26px; }
+.lobby-studio__start { background:#d9ef7a; color:#11170c; box-shadow:0 6px 28px #d9ef7a12; border-radius:10px; font-weight:800; }
+.lobby-studio__start:hover { background:#e6f6a6; }
+.lobby-studio__readiness { font-size:13px; color:#c5c9d4; }
+.lobby-studio__timeout { max-width:32em; color:#9097aa; font-size:11px; text-align:center; margin-top:8px; }
+.lobby-studio :is(button,a,input,select):focus-visible { outline:2px solid #d9ef7a; outline-offset:4px; }
+@media(max-width:480px) {
+  .lobby-studio__header { padding-top:28px; }
+  .lobby-studio__intro { font-size:12px; line-height:1.7; }
+  .lobby-studio__invite > div { padding:12px; }
+  .lobby-studio__invite button { width:100%; }
+  .lobby-studio__seats > [data-seat] { padding:20px 8px; }
+  .lobby-studio__code > p { font-size:24px; }
+}
+@media(prefers-reduced-motion:reduce) { .lobby-studio * { animation:none!important; transition:none!important; } }
+
+.lobby-studio__role { display:flex; align-items:baseline; flex-wrap:wrap; gap:8px 18px; padding:16px 0; margin-bottom:14px; border-block:1px solid #ffffff12; }
+.lobby-studio__role strong { font-size:14px; color:#d9ef7a; }
+.lobby-studio__role span { font-size:13px; color:#b6bed0; line-height:1.6; }
+.lobby-studio__code > button { min-height:44px; }
+.lobby-studio__actions > :is(button,a) { min-height:44px; display:flex; align-items:center; justify-content:center; }

@@ -1,6 +1,6 @@
 # AkılVoltası maç istatistikleri
 
-[English](README.md) · [JavaScript örneği](examples/summary.mjs) · [TypeScript örneği](examples/typed.mts)
+[Canlı oyunu oyna](https://akilvoltasi.vercel.app/) · [Web istemcisi ve oynanabilir demo](web/) · [English](README.md) · [JavaScript örneği](examples/summary.mjs) · [TypeScript örneği](examples/typed.mts)
 
 Bu modül AkılVoltası’nın maç geçmişi ekranındaki hesaplamalardan ayrıldı. Bir oyuncunun galibiyet sayısını, toplam XP’sini, doğru cevap yüzdesini ve en başarılı olduğu kategoriyi hesaplar. Tarayıcıda veya Node.js üzerinde çalışır. Tüm örnekler kurgusaldır.
 

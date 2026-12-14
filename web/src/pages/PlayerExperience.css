@@ -1,0 +1,14 @@
+.arena-showcase { overflow-wrap: anywhere; }
+.experience-hero { background: radial-gradient(ellipse at 10% 0%, #ff007f12, transparent 55%), radial-gradient(ellipse at 95% 65%, #00f0ff16, transparent 60%); }
+.trial-card { position: relative; background-image: linear-gradient(145deg, #00f0ff0a, transparent 55%); }
+.trial-card::before { content: ''; position: absolute; width: 70px; height: 4px; background: #00f0ff; top: -4px; left: 30px; box-shadow: 0 0 24px #00f0ff80; }
+.trial-option { transition: border-color .15s, transform .15s; min-height: 80px; }
+.trial-option:enabled:hover { border-color: #00f0ff; transform: translateY(-2px); }
+.mode-showcase { transition: transform .2s, border-color .2s; }
+.mode-showcase:hover { transform: translateY(-4px); border-color: #00f0ff; }
+#dene, #daily-arena { scroll-margin-top: 24px; }
+.outfit-stage { background: radial-gradient(ellipse at center, #ff007f20, transparent 70%), #0c091b; }
+.arena-showcase :focus-visible, .store-experience :focus-visible { outline: 3px solid #00f0ff; outline-offset: 4px; }
+.purchase-dialog { background: #20133e; color: white; border: 2px solid #00f0ff; border-radius: 24px; padding: 28px; width: min(440px, calc(100vw - 32px)); margin: auto; }
+.purchase-dialog::backdrop { background: #05020dcc; backdrop-filter: blur(5px); }
+@media (prefers-reduced-motion: reduce) { .trial-option, .mode-showcase { transition: none; } .mode-showcase:hover, .trial-option:enabled:hover { transform: none; } }

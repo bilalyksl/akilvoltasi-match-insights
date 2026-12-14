@@ -1,0 +1,7 @@
+.tournament-admin[data-tab="overview"] > [data-panel]:not([data-panel="overview"]) {display:none;}
+.tournament-admin[data-tab="bank"] > [data-panel]:not([data-panel="bank"]) {display:none;}
+.tournament-admin[data-tab="invites"] > [data-panel]:not([data-panel="invites"]) {display:none;}
+.tournament-admin[data-tab="players"] > [data-panel]:not([data-panel="players"]) {display:none;}
+.tournament-admin[data-tab="studio"] > [data-panel]:not([data-panel="studio"]) {display:none;}
+.tournament-admin[data-tab="extras"] > [data-panel]:not([data-panel="extras"]) {display:none;}
+.tournament-admin[data-tab="audit"] > [data-panel]:not([data-panel="audit"]) {display:none;}

@@ -1,0 +1,16 @@
+/* Dedicated OBS layout. The normal player and admin pages retain their scrolling layout. */
+@media (min-width: 1000px) {
+ .tournament-stage {height:100dvh; min-height:0; box-sizing:border-box; display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); grid-template-rows:auto minmax(0,1fr); gap:24px; overflow:hidden; background:radial-gradient(ellipse at top left,#19103a,#090718 65%);}
+ .tournament-stage > * {margin-block:0!important; min-width:0; min-height:0;}
+ .tournament-stage > header {grid-column:1/-1;}
+ .tournament-stage > .tournament-stage-cameras {grid-column:1; grid-row:2; grid-template-columns:1fr; grid-auto-rows:minmax(0,1fr);}
+ .tournament-stage-cameras > div > .aspect-video {aspect-ratio:auto; height:100%;}
+ .tournament-stage > .tournament-stage-question {grid-column:2; grid-row:2; align-content:center; overflow:auto;}
+ .tournament-stage > .tournament-stage-ranking {overflow:auto;}
+ .tournament-stage[data-mode=classic] > .tournament-stage-cameras, .tournament-stage[data-scene=grid] > .tournament-stage-cameras {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .tournament-stage[data-scene=host] > .tournament-stage-cameras {grid-column:1/-1; grid-template-columns:1fr; width:min(100%,1400px); justify-self:center;}
+ .tournament-stage[data-scene=scores] > .tournament-stage-ranking, .tournament-stage > .tournament-stage-winner {grid-column:1/-1; align-content:center;}
+ .tournament-stage[data-scene=winner] > .tournament-stage-ranking {display:none;}
+ .tournament-stage > .text-center {grid-column:1/-1;}
+ .tournament-stage > p {position:absolute; bottom:8px; left:40px;}
+}

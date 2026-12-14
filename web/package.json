@@ -1,0 +1,35 @@
+{
+  "name": "akilvoltasi-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner",
+    "build": "vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs local-db-kit/rules.test.mjs",
+    "test:preview": "node tests/preview.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.106.1",
+    "agora-rtc-sdk-ng": "^4.24.3",
+    "canvas-confetti": "^1.9.4",
+    "lucide-react": "^1.26.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.4.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.14",
+    "@playwright/test": "^1.52.0",
+    "@tailwindcss/vite": "^4.0.14",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.14",
+    "typescript": "7.0.2",
+    "vite": "^6.2.2"
+  }
+}

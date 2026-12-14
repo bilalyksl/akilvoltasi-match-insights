@@ -1,0 +1,25 @@
+.store-experience { color: #f3f0e7; }
+.store-paths { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); border-block: 1px solid #ffffff24; }
+.store-paths button { display: flex; align-items: center; gap: 12px; text-align: left; min-width: 0; min-height: 92px; padding: 18px 12px; background: transparent; border-bottom: 3px solid transparent; transition: background .15s; }
+.store-paths button:hover { background: #ffffff08; }
+.store-paths button[aria-pressed="true"] { background: #e4f58b0d; border-bottom-color: #e4f58b; }
+.store-paths strong { display: block; font-size: 14px; }
+.store-paths small { display: block; font-size: 11px; color: #c2c5cf; margin-top: 5px; line-height: 1.5; }
+.store-paths__icon { font-size: 25px; color: #e4f58b; min-width: 30px; font-weight: 800; }
+.store-category-context { font-size: 14px; color: #c2c5cf; max-width: 72ch; line-height: 1.65; }
+.store-experience #store-products > article, .store-experience .currency-products > article { background: #111a2a; border: 1px solid #ffffff20; border-radius: 18px; box-shadow: none; }
+.store-experience #style-studio { border: 1px solid #ffffff20; background: #111a2a; }
+.store-experience .outfit-stage { background: radial-gradient(ellipse at center, #e4f58b14, transparent 70%), #0b101d; }
+.currency-explainer { border-left: 3px solid #e4f58b; padding: 4px 0 4px 16px; color: #c2c5cf; font-size: 13px; line-height: 1.65; }
+.currency-explainer strong { color: #f3f0e7; }
+@media (max-width: 640px) { .store-paths { grid-template-columns: repeat(2,minmax(0,1fr)); } .store-paths button { min-height: 88px; gap: 8px; padding: 12px 8px; } .store-paths__icon { min-width: 24px; font-size: 22px; } .store-experience #style-studio { grid-template-columns: minmax(0,1fr); } .store-experience #style-studio > div + div { padding-top: 4px; } }
+@media (prefers-reduced-motion: reduce) { .store-paths button { transition: none; } }
+
+.store-experience section[aria-label="Kozmetik ara ve filtrele"] { background: #111a2a; border-color: #ffffff20; }
+
+.store-goal { padding: 20px; border-left: 3px solid #e4f58b; background: #111a2a; display: grid; gap: 12px; }
+.store-goal__heading, .store-goal__actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.store-goal__actions { justify-content: flex-start; }
+.store-goal button, .store-goal a { min-height: 44px; display: inline-flex; align-items: center; padding: 8px; font-size: 13px; color: #e4f58b; }
+.store-goal button:disabled { color: #a1a1aa; opacity: .7; }
+.store-goal button:focus-visible, .store-goal a:focus-visible { outline: 2px solid #e4f58b; outline-offset: 2px; }

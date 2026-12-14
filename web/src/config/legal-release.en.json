@@ -1,0 +1,85 @@
+{
+  "version": "demo-v1",
+  "published_date": "2026-12-13",
+  "membership_statement": "I accept the Membership Agreement and Terms of Use.",
+  "notice_statement": "I have read the sample privacy notice.",
+  "documents": {
+    "kullanim-kosullari": {
+      "title": "Demo · Membership and terms of use",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "This page illustrates the registration screen. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "kvkk": {
+      "title": "Demo · Personal data notice",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "Use fictional player details for testing. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "gizlilik": {
+      "title": "Demo · Privacy",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "Do not enter real account, identity or payment details. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "cerezler": {
+      "title": "Demo · Cookies and local storage",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "The language preference may be saved in this browser. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "mesafeli-satis": {
+      "title": "Demo · Distance sales",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "Explore the store example without making a purchase. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "on-bilgilendirme": {
+      "title": "Demo · Pre-contract information",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "Sample packages illustrate the user interface only. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "iptal-iade": {
+      "title": "Demo · Cancellations and refunds",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "Do not submit real orders or refund requests from this demo. This sample text has no contractual effect."
+        }
+      ]
+    },
+    "iletisim": {
+      "title": "Demo · Contact",
+      "sections": [
+        {
+          "title": "Local demo only",
+          "text": "demo@example.invalid is a placeholder email address. This sample text has no contractual effect."
+        }
+      ]
+    }
+  },
+  "purchase_statements": [
+    "I have reviewed the sample package.",
+    "I have read the demonstration terms.",
+    "I understand that this is a local demo."
+  ]
+}
